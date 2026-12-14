@@ -1,7 +1,7 @@
 CAFE MENU
 ---------
 Coffee: 60
-Tea: 30
+Tea: 50
 Sandwich: 120
 
 Hours: 8am-8pm
