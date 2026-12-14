@@ -4,4 +4,4 @@ Coffee: 50
 Tea: 30
 Sandwich: 120
 
-Hours: 9am-5pm
+Hours: 8am-8pm
