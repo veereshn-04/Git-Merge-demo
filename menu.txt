@@ -1,6 +1,6 @@
 CAFE MENU
 ---------
-Coffee: 50
+Coffee: 60
 Tea: 30
 Sandwich: 120
 
